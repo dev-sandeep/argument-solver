@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "1-Tap Argument Solver",
+    "slug": "argument-solver",
+    "version": "1.0.0",
+    "platforms": ["ios", "android", "web"],
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "softwareKeyboardLayoutMode": "pan"
+    }
+  }
+}

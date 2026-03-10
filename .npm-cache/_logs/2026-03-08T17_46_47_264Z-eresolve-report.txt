@@ -1,0 +1,670 @@
+'Log files:
+D:\Coding\Calculators\argument-solver\.npm-cache\_logs\2026-03-08T17_46_47_264Z-debug-0.log
+
+# npm resolution error report
+
+While resolving: react-native@0.81.5
+Found: @types/react@19.0.14
+node_modules/@types/react
+  peerOptional @types/react@"^19.1.0" from @react-native/virtualized-lists@0.81.5
+  node_modules/react-native/node_modules/@react-native/virtualized-lists
+    @react-native/virtualized-lists@"0.81.5" from react-native@0.81.5
+    node_modules/react-native
+      react-native@"0.81.5" from the root project
+      peerOptional react-native@"*" from @expo/devtools@0.1.8
+      node_modules/@expo/devtools
+        @expo/devtools@"0.1.8" from expo@54.0.33
+        node_modules/expo
+          expo@"~54.0.0" from the root project
+          peerOptional expo@"*" from @expo/metro-config@54.0.14
+          node_modules/@expo/metro-config
+            @expo/metro-config@"54.0.14" from expo@54.0.33
+            @expo/metro-config@"~54.0.14" from @expo/cli@54.0.23
+            node_modules/expo/node_modules/@expo/cli
+              @expo/cli@"54.0.23" from expo@54.0.33
+          peer expo@"*" from @expo/prebuild-config@54.0.8
+          node_modules/@expo/prebuild-config
+            @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.23
+            node_modules/expo/node_modules/@expo/cli
+              @expo/cli@"54.0.23" from expo@54.0.33
+          peer expo@"*" from expo-asset@12.0.12
+          node_modules/expo-asset
+            expo-asset@"~12.0.12" from expo@54.0.33
+          peer expo@"*" from expo-constants@18.0.13
+          node_modules/expo-constants
+            expo-constants@"~18.0.13" from expo@54.0.33
+            expo-constants@"~18.0.12" from expo-asset@12.0.12
+            node_modules/expo-asset
+              expo-asset@"~12.0.12" from expo@54.0.33
+          peer expo@"*" from expo-file-system@19.0.21
+          node_modules/expo-file-system
+            expo-file-system@"~19.0.21" from expo@54.0.33
+          peer expo@"*" from expo-keep-awake@15.0.8
+          node_modules/expo-keep-awake
+            expo-keep-awake@"~15.0.8" from expo@54.0.33
+          peer expo@"*" from expo-sensors@15.0.8
+          node_modules/expo-sensors
+            expo-sensors@"~15.0.0" from the root project
+          peer expo@"*" from @expo/cli@54.0.23
+          node_modules/expo/node_modules/@expo/cli
+            @expo/cli@"54.0.23" from expo@54.0.33
+          peerOptional expo@"*" from babel-preset-expo@54.0.10
+          node_modules/expo/node_modules/babel-preset-expo
+            babel-preset-expo@"~54.0.10" from expo@54.0.33
+          peer expo@"*" from expo-av@16.0.8
+          node_modules/expo-av
+            expo-av@"~16.0.8" from the root project
+          peer expo@"*" from expo-font@14.0.11
+          node_modules/expo-font
+            expo-font@"~14.0.11" from the root project
+            expo-font@"~14.0.11" from expo@54.0.33
+            peer expo-font@">=14.0.4" from @expo/vector-icons@15.1.1
+            node_modules/expo/node_modules/@expo/vector-icons
+              @expo/vector-icons@"^15.0.3" from expo@54.0.33
+          peer expo@"*" from expo-haptics@15.0.8
+          node_modules/expo-haptics
+            expo-haptics@"~15.0.8" from the root project
+      peer react-native@"*" from expo@54.0.33
+      node_modules/expo
+        expo@"~54.0.0" from the root project
+        peerOptional expo@"*" from @expo/metro-config@54.0.14
+        node_modules/@expo/metro-config
+          @expo/metro-config@"54.0.14" from expo@54.0.33
+          @expo/metro-config@"~54.0.14" from @expo/cli@54.0.23
+          node_modules/expo/node_modules/@expo/cli
+            @expo/cli@"54.0.23" from expo@54.0.33
+        peer expo@"*" from @expo/prebuild-config@54.0.8
+        node_modules/@expo/prebuild-config
+          @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.23
+          node_modules/expo/node_modules/@expo/cli
+            @expo/cli@"54.0.23" from expo@54.0.33
+        peer expo@"*" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.33
+        peer expo@"*" from expo-constants@18.0.13
+        node_modules/expo-constants
+          expo-constants@"~18.0.13" from expo@54.0.33
+          expo-constants@"~18.0.12" from expo-asset@12.0.12
+          node_modules/expo-asset
+            expo-asset@"~12.0.12" from expo@54.0.33
+        peer expo@"*" from expo-file-system@19.0.21
+        node_modules/expo-file-system
+          expo-file-system@"~19.0.21" from expo@54.0.33
+        peer expo@"*" from expo-keep-awake@15.0.8
+        node_modules/expo-keep-awake
+          expo-keep-awake@"~15.0.8" from expo@54.0.33
+        peer expo@"*" from expo-sensors@15.0.8
+        node_modules/expo-sensors
+          expo-sensors@"~15.0.0" from the root project
+        peer expo@"*" from @expo/cli@54.0.23
+        node_modules/expo/node_modules/@expo/cli
+          @expo/cli@"54.0.23" from expo@54.0.33
+        peerOptional expo@"*" from babel-preset-expo@54.0.10
+        node_modules/expo/node_modules/babel-preset-expo
+          babel-preset-expo@"~54.0.10" from expo@54.0.33
+        peer expo@"*" from expo-av@16.0.8
+        node_modules/expo-av
+          expo-av@"~16.0.8" from the root project
+        peer expo@"*" from expo-font@14.0.11
+        node_modules/expo-font
+          expo-font@"~14.0.11" from the root project
+          expo-font@"~14.0.11" from expo@54.0.33
+          peer expo-font@">=14.0.4" from @expo/vector-icons@15.1.1
+          node_modules/expo/node_modules/@expo/vector-icons
+            @expo/vector-icons@"^15.0.3" from expo@54.0.33
+        peer expo@"*" from expo-haptics@15.0.8
+        node_modules/expo-haptics
+          expo-haptics@"~15.0.8" from the root project
+      peerOptional react-native@"*" from @expo/cli@54.0.23
+      node_modules/expo/node_modules/@expo/cli
+        @expo/cli@"54.0.23" from expo@54.0.33
+      peer react-native@"*" from @expo/vector-icons@15.1.1
+      node_modules/expo/node_modules/@expo/vector-icons
+        @expo/vector-icons@"^15.0.3" from expo@54.0.33
+      peer react-native@"*" from expo-asset@12.0.12
+      node_modules/expo-asset
+        expo-asset@"~12.0.12" from expo@54.0.33
+      peer react-native@"*" from expo-constants@18.0.13
+      node_modules/expo-constants
+        expo-constants@"~18.0.13" from expo@54.0.33
+        expo-constants@"~18.0.12" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.33
+      peer react-native@"*" from expo-file-system@19.0.21
+      node_modules/expo-file-system
+        expo-file-system@"~19.0.21" from expo@54.0.33
+      peer react-native@"*" from expo-modules-core@3.0.29
+      node_modules/expo-modules-core
+        expo-modules-core@"3.0.29" from expo@54.0.33
+        node_modules/expo
+          expo@"~54.0.0" from the root project
+          peerOptional expo@"*" from @expo/metro-config@54.0.14
+          node_modules/@expo/metro-config
+            @expo/metro-config@"54.0.14" from expo@54.0.33
+            @expo/metro-config@"~54.0.14" from @expo/cli@54.0.23
+            node_modules/expo/node_modules/@expo/cli
+              @expo/cli@"54.0.23" from expo@54.0.33
+          peer expo@"*" from @expo/prebuild-config@54.0.8
+          node_modules/@expo/prebuild-config
+            @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.23
+            node_modules/expo/node_modules/@expo/cli
+              @expo/cli@"54.0.23" from expo@54.0.33
+          peer expo@"*" from expo-asset@12.0.12
+          node_modules/expo-asset
+            expo-asset@"~12.0.12" from expo@54.0.33
+          peer expo@"*" from expo-constants@18.0.13
+          node_modules/expo-constants
+            expo-constants@"~18.0.13" from expo@54.0.33
+            expo-constants@"~18.0.12" from expo-asset@12.0.12
+            node_modules/expo-asset
+              expo-asset@"~12.0.12" from expo@54.0.33
+          peer expo@"*" from expo-file-system@19.0.21
+          node_modules/expo-file-system
+            expo-file-system@"~19.0.21" from expo@54.0.33
+          peer expo@"*" from expo-keep-awake@15.0.8
+          node_modules/expo-keep-awake
+            expo-keep-awake@"~15.0.8" from expo@54.0.33
+          peer expo@"*" from expo-sensors@15.0.8
+          node_modules/expo-sensors
+            expo-sensors@"~15.0.0" from the root project
+          peer expo@"*" from @expo/cli@54.0.23
+          node_modules/expo/node_modules/@expo/cli
+            @expo/cli@"54.0.23" from expo@54.0.33
+          peerOptional expo@"*" from babel-preset-expo@54.0.10
+          node_modules/expo/node_modules/babel-preset-expo
+            babel-preset-expo@"~54.0.10" from expo@54.0.33
+          peer expo@"*" from expo-av@16.0.8
+          node_modules/expo-av
+            expo-av@"~16.0.8" from the root project
+          peer expo@"*" from expo-font@14.0.11
+          node_modules/expo-font
+            expo-font@"~14.0.11" from the root project
+            expo-font@"~14.0.11" from expo@54.0.33
+            peer expo-font@">=14.0.4" from @expo/vector-icons@15.1.1
+            node_modules/expo/node_modules/@expo/vector-icons
+              @expo/vector-icons@"^15.0.3" from expo@54.0.33
+          peer expo@"*" from expo-haptics@15.0.8
+          node_modules/expo-haptics
+            expo-haptics@"~15.0.8" from the root project
+      peer react-native@"*" from expo-sensors@15.0.8
+      node_modules/expo-sensors
+        expo-sensors@"~15.0.0" from the root project
+      peer react-native@"*" from expo-av@16.0.8
+      node_modules/expo-av
+        expo-av@"~16.0.8" from the root project
+      peer react-native@"*" from expo-font@14.0.11
+      node_modules/expo-font
+        expo-font@"~14.0.11" from the root project
+        expo-font@"~14.0.11" from expo@54.0.33
+        peer expo-font@">=14.0.4" from @expo/vector-icons@15.1.1
+        node_modules/expo/node_modules/@expo/vector-icons
+          @expo/vector-icons@"^15.0.3" from expo@54.0.33
+      peer react-native@"*" from expo-status-bar@3.0.9
+      node_modules/expo-status-bar
+        expo-status-bar@"~3.0.9" from the root project
+      peer react-native@"*" from react-native-reanimated@4.1.6
+      node_modules/react-native-reanimated
+        react-native-reanimated@"~4.1.1" from the root project
+      peer react-native@"*" from react-native-worklets@0.7.4
+      node_modules/react-native-worklets
+        peer react-native-worklets@">=0.5.0" from react-native-reanimated@4.1.6
+        node_modules/react-native-reanimated
+          react-native-reanimated@"~4.1.1" from the root project
+      peer react-native@"*" from react-native-safe-area-context@5.6.2
+      node_modules/react-native-safe-area-context
+        react-native-safe-area-context@"~5.6.0" from the root project
+      peer react-native@"*" from react-native-svg@15.12.1
+      node_modules/react-native-svg
+        react-native-svg@"15.12.1" from the root project
+      peer react-native@"*" from react-native-is-edge-to-edge@1.3.1
+      node_modules/react-native-is-edge-to-edge
+        react-native-is-edge-to-edge@"^1.2.1" from expo-status-bar@3.0.9
+        node_modules/expo-status-bar
+          expo-status-bar@"~3.0.9" from the root project
+        react-native-is-edge-to-edge@"^1.2.1" from react-native-reanimated@4.1.6
+        node_modules/react-native-reanimated
+          react-native-reanimated@"~4.1.1" from the root project
+      peer react-native@"*" from @react-native/virtualized-lists@0.81.5
+
+Could not resolve dependency:
+peerOptional @types/react@"^19.1.0" from react-native@0.81.5
+node_modules/react-native
+  react-native@"0.81.5" from the root project
+  peerOptional react-native@"*" from @expo/devtools@0.1.8
+  node_modules/@expo/devtools
+    @expo/devtools@"0.1.8" from expo@54.0.33
+    node_modules/expo
+      expo@"~54.0.0" from the root project
+      peerOptional expo@"*" from @expo/metro-config@54.0.14
+      node_modules/@expo/metro-config
+        @expo/metro-config@"54.0.14" from expo@54.0.33
+        @expo/metro-config@"~54.0.14" from @expo/cli@54.0.23
+        node_modules/expo/node_modules/@expo/cli
+          @expo/cli@"54.0.23" from expo@54.0.33
+      peer expo@"*" from @expo/prebuild-config@54.0.8
+      node_modules/@expo/prebuild-config
+        @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.23
+        node_modules/expo/node_modules/@expo/cli
+          @expo/cli@"54.0.23" from expo@54.0.33
+      peer expo@"*" from expo-asset@12.0.12
+      node_modules/expo-asset
+        expo-asset@"~12.0.12" from expo@54.0.33
+      peer expo@"*" from expo-constants@18.0.13
+      node_modules/expo-constants
+        expo-constants@"~18.0.13" from expo@54.0.33
+        expo-constants@"~18.0.12" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.33
+      peer expo@"*" from expo-file-system@19.0.21
+      node_modules/expo-file-system
+        expo-file-system@"~19.0.21" from expo@54.0.33
+      peer expo@"*" from expo-keep-awake@15.0.8
+      node_modules/expo-keep-awake
+        expo-keep-awake@"~15.0.8" from expo@54.0.33
+      peer expo@"*" from expo-sensors@15.0.8
+      node_modules/expo-sensors
+        expo-sensors@"~15.0.0" from the root project
+      peer expo@"*" from @expo/cli@54.0.23
+      node_modules/expo/node_modules/@expo/cli
+        @expo/cli@"54.0.23" from expo@54.0.33
+      peerOptional expo@"*" from babel-preset-expo@54.0.10
+      node_modules/expo/node_modules/babel-preset-expo
+        babel-preset-expo@"~54.0.10" from expo@54.0.33
+      peer expo@"*" from expo-av@16.0.8
+      node_modules/expo-av
+        expo-av@"~16.0.8" from the root project
+      peer expo@"*" from expo-font@14.0.11
+      node_modules/expo-font
+        expo-font@"~14.0.11" from the root project
+        expo-font@"~14.0.11" from expo@54.0.33
+        peer expo-font@">=14.0.4" from @expo/vector-icons@15.1.1
+        node_modules/expo/node_modules/@expo/vector-icons
+          @expo/vector-icons@"^15.0.3" from expo@54.0.33
+      peer expo@"*" from expo-haptics@15.0.8
+      node_modules/expo-haptics
+        expo-haptics@"~15.0.8" from the root project
+  peer react-native@"*" from expo@54.0.33
+  node_modules/expo
+    expo@"~54.0.0" from the root project
+    peerOptional expo@"*" from @expo/metro-config@54.0.14
+    node_modules/@expo/metro-config
+      @expo/metro-config@"54.0.14" from expo@54.0.33
+      @expo/metro-config@"~54.0.14" from @expo/cli@54.0.23
+      node_modules/expo/node_modules/@expo/cli
+        @expo/cli@"54.0.23" from expo@54.0.33
+    peer expo@"*" from @expo/prebuild-config@54.0.8
+    node_modules/@expo/prebuild-config
+      @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.23
+      node_modules/expo/node_modules/@expo/cli
+        @expo/cli@"54.0.23" from expo@54.0.33
+    peer expo@"*" from expo-asset@12.0.12
+    node_modules/expo-asset
+      expo-asset@"~12.0.12" from expo@54.0.33
+    peer expo@"*" from expo-constants@18.0.13
+    node_modules/expo-constants
+      expo-constants@"~18.0.13" from expo@54.0.33
+      expo-constants@"~18.0.12" from expo-asset@12.0.12
+      node_modules/expo-asset
+        expo-asset@"~12.0.12" from expo@54.0.33
+    peer expo@"*" from expo-file-system@19.0.21
+    node_modules/expo-file-system
+      expo-file-system@"~19.0.21" from expo@54.0.33
+    peer expo@"*" from expo-keep-awake@15.0.8
+    node_modules/expo-keep-awake
+      expo-keep-awake@"~15.0.8" from expo@54.0.33
+    peer expo@"*" from expo-sensors@15.0.8
+    node_modules/expo-sensors
+      expo-sensors@"~15.0.0" from the root project
+    peer expo@"*" from @expo/cli@54.0.23
+    node_modules/expo/node_modules/@expo/cli
+      @expo/cli@"54.0.23" from expo@54.0.33
+    peerOptional expo@"*" from babel-preset-expo@54.0.10
+    node_modules/expo/node_modules/babel-preset-expo
+      babel-preset-expo@"~54.0.10" from expo@54.0.33
+    peer expo@"*" from expo-av@16.0.8
+    node_modules/expo-av
+      expo-av@"~16.0.8" from the root project
+    peer expo@"*" from expo-font@14.0.11
+    node_modules/expo-font
+      expo-font@"~14.0.11" from the root project
+      expo-font@"~14.0.11" from expo@54.0.33
+      peer expo-font@">=14.0.4" from @expo/vector-icons@15.1.1
+      node_modules/expo/node_modules/@expo/vector-icons
+        @expo/vector-icons@"^15.0.3" from expo@54.0.33
+    peer expo@"*" from expo-haptics@15.0.8
+    node_modules/expo-haptics
+      expo-haptics@"~15.0.8" from the root project
+  peerOptional react-native@"*" from @expo/cli@54.0.23
+  node_modules/expo/node_modules/@expo/cli
+    @expo/cli@"54.0.23" from expo@54.0.33
+  peer react-native@"*" from @expo/vector-icons@15.1.1
+  node_modules/expo/node_modules/@expo/vector-icons
+    @expo/vector-icons@"^15.0.3" from expo@54.0.33
+  peer react-native@"*" from expo-asset@12.0.12
+  node_modules/expo-asset
+    expo-asset@"~12.0.12" from expo@54.0.33
+  peer react-native@"*" from expo-constants@18.0.13
+  node_modules/expo-constants
+    expo-constants@"~18.0.13" from expo@54.0.33
+    expo-constants@"~18.0.12" from expo-asset@12.0.12
+    node_modules/expo-asset
+      expo-asset@"~12.0.12" from expo@54.0.33
+  peer react-native@"*" from expo-file-system@19.0.21
+  node_modules/expo-file-system
+    expo-file-system@"~19.0.21" from expo@54.0.33
+  peer react-native@"*" from expo-modules-core@3.0.29
+  node_modules/expo-modules-core
+    expo-modules-core@"3.0.29" from expo@54.0.33
+    node_modules/expo
+      expo@"~54.0.0" from the root project
+      peerOptional expo@"*" from @expo/metro-config@54.0.14
+      node_modules/@expo/metro-config
+        @expo/metro-config@"54.0.14" from expo@54.0.33
+        @expo/metro-config@"~54.0.14" from @expo/cli@54.0.23
+        node_modules/expo/node_modules/@expo/cli
+          @expo/cli@"54.0.23" from expo@54.0.33
+      peer expo@"*" from @expo/prebuild-config@54.0.8
+      node_modules/@expo/prebuild-config
+        @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.23
+        node_modules/expo/node_modules/@expo/cli
+          @expo/cli@"54.0.23" from expo@54.0.33
+      peer expo@"*" from expo-asset@12.0.12
+      node_modules/expo-asset
+        expo-asset@"~12.0.12" from expo@54.0.33
+      peer expo@"*" from expo-constants@18.0.13
+      node_modules/expo-constants
+        expo-constants@"~18.0.13" from expo@54.0.33
+        expo-constants@"~18.0.12" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.33
+      peer expo@"*" from expo-file-system@19.0.21
+      node_modules/expo-file-system
+        expo-file-system@"~19.0.21" from expo@54.0.33
+      peer expo@"*" from expo-keep-awake@15.0.8
+      node_modules/expo-keep-awake
+        expo-keep-awake@"~15.0.8" from expo@54.0.33
+      peer expo@"*" from expo-sensors@15.0.8
+      node_modules/expo-sensors
+        expo-sensors@"~15.0.0" from the root project
+      peer expo@"*" from @expo/cli@54.0.23
+      node_modules/expo/node_modules/@expo/cli
+        @expo/cli@"54.0.23" from expo@54.0.33
+      peerOptional expo@"*" from babel-preset-expo@54.0.10
+      node_modules/expo/node_modules/babel-preset-expo
+        babel-preset-expo@"~54.0.10" from expo@54.0.33
+      peer expo@"*" from expo-av@16.0.8
+      node_modules/expo-av
+        expo-av@"~16.0.8" from the root project
+      peer expo@"*" from expo-font@14.0.11
+      node_modules/expo-font
+        expo-font@"~14.0.11" from the root project
+        expo-font@"~14.0.11" from expo@54.0.33
+        peer expo-font@">=14.0.4" from @expo/vector-icons@15.1.1
+        node_modules/expo/node_modules/@expo/vector-icons
+          @expo/vector-icons@"^15.0.3" from expo@54.0.33
+      peer expo@"*" from expo-haptics@15.0.8
+      node_modules/expo-haptics
+        expo-haptics@"~15.0.8" from the root project
+  peer react-native@"*" from expo-sensors@15.0.8
+  node_modules/expo-sensors
+    expo-sensors@"~15.0.0" from the root project
+  peer react-native@"*" from expo-av@16.0.8
+  node_modules/expo-av
+    expo-av@"~16.0.8" from the root project
+  peer react-native@"*" from expo-font@14.0.11
+  node_modules/expo-font
+    expo-font@"~14.0.11" from the root project
+    expo-font@"~14.0.11" from expo@54.0.33
+    peer expo-font@">=14.0.4" from @expo/vector-icons@15.1.1
+    node_modules/expo/node_modules/@expo/vector-icons
+      @expo/vector-icons@"^15.0.3" from expo@54.0.33
+  peer react-native@"*" from expo-status-bar@3.0.9
+  node_modules/expo-status-bar
+    expo-status-bar@"~3.0.9" from the root project
+  peer react-native@"*" from react-native-reanimated@4.1.6
+  node_modules/react-native-reanimated
+    react-native-reanimated@"~4.1.1" from the root project
+  peer react-native@"*" from react-native-worklets@0.7.4
+  node_modules/react-native-worklets
+    peer react-native-worklets@">=0.5.0" from react-native-reanimated@4.1.6
+    node_modules/react-native-reanimated
+      react-native-reanimated@"~4.1.1" from the root project
+  peer react-native@"*" from react-native-safe-area-context@5.6.2
+  node_modules/react-native-safe-area-context
+    react-native-safe-area-context@"~5.6.0" from the root project
+  peer react-native@"*" from react-native-svg@15.12.1
+  node_modules/react-native-svg
+    react-native-svg@"15.12.1" from the root project
+  peer react-native@"*" from react-native-is-edge-to-edge@1.3.1
+  node_modules/react-native-is-edge-to-edge
+    react-native-is-edge-to-edge@"^1.2.1" from expo-status-bar@3.0.9
+    node_modules/expo-status-bar
+      expo-status-bar@"~3.0.9" from the root project
+    react-native-is-edge-to-edge@"^1.2.1" from react-native-reanimated@4.1.6
+    node_modules/react-native-reanimated
+      react-native-reanimated@"~4.1.1" from the root project
+  peer react-native@"*" from @react-native/virtualized-lists@0.81.5
+
+Conflicting peer dependency: @types/react@19.2.14
+node_modules/@types/react
+  peerOptional @types/react@"^19.1.0" from react-native@0.81.5
+  node_modules/react-native
+    react-native@"0.81.5" from the root project
+    peerOptional react-native@"*" from @expo/devtools@0.1.8
+    node_modules/@expo/devtools
+      @expo/devtools@"0.1.8" from expo@54.0.33
+      node_modules/expo
+        expo@"~54.0.0" from the root project
+        peerOptional expo@"*" from @expo/metro-config@54.0.14
+        node_modules/@expo/metro-config
+          @expo/metro-config@"54.0.14" from expo@54.0.33
+          @expo/metro-config@"~54.0.14" from @expo/cli@54.0.23
+          node_modules/expo/node_modules/@expo/cli
+            @expo/cli@"54.0.23" from expo@54.0.33
+        peer expo@"*" from @expo/prebuild-config@54.0.8
+        node_modules/@expo/prebuild-config
+          @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.23
+          node_modules/expo/node_modules/@expo/cli
+            @expo/cli@"54.0.23" from expo@54.0.33
+        peer expo@"*" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.33
+        peer expo@"*" from expo-constants@18.0.13
+        node_modules/expo-constants
+          expo-constants@"~18.0.13" from expo@54.0.33
+          expo-constants@"~18.0.12" from expo-asset@12.0.12
+          node_modules/expo-asset
+            expo-asset@"~12.0.12" from expo@54.0.33
+        peer expo@"*" from expo-file-system@19.0.21
+        node_modules/expo-file-system
+          expo-file-system@"~19.0.21" from expo@54.0.33
+        peer expo@"*" from expo-keep-awake@15.0.8
+        node_modules/expo-keep-awake
+          expo-keep-awake@"~15.0.8" from expo@54.0.33
+        peer expo@"*" from expo-sensors@15.0.8
+        node_modules/expo-sensors
+          expo-sensors@"~15.0.0" from the root project
+        peer expo@"*" from @expo/cli@54.0.23
+        node_modules/expo/node_modules/@expo/cli
+          @expo/cli@"54.0.23" from expo@54.0.33
+        peerOptional expo@"*" from babel-preset-expo@54.0.10
+        node_modules/expo/node_modules/babel-preset-expo
+          babel-preset-expo@"~54.0.10" from expo@54.0.33
+        peer expo@"*" from expo-av@16.0.8
+        node_modules/expo-av
+          expo-av@"~16.0.8" from the root project
+        peer expo@"*" from expo-font@14.0.11
+        node_modules/expo-font
+          expo-font@"~14.0.11" from the root project
+          expo-font@"~14.0.11" from expo@54.0.33
+          peer expo-font@">=14.0.4" from @expo/vector-icons@15.1.1
+          node_modules/expo/node_modules/@expo/vector-icons
+            @expo/vector-icons@"^15.0.3" from expo@54.0.33
+        peer expo@"*" from expo-haptics@15.0.8
+        node_modules/expo-haptics
+          expo-haptics@"~15.0.8" from the root project
+    peer react-native@"*" from expo@54.0.33
+    node_modules/expo
+      expo@"~54.0.0" from the root project
+      peerOptional expo@"*" from @expo/metro-config@54.0.14
+      node_modules/@expo/metro-config
+        @expo/metro-config@"54.0.14" from expo@54.0.33
+        @expo/metro-config@"~54.0.14" from @expo/cli@54.0.23
+        node_modules/expo/node_modules/@expo/cli
+          @expo/cli@"54.0.23" from expo@54.0.33
+      peer expo@"*" from @expo/prebuild-config@54.0.8
+      node_modules/@expo/prebuild-config
+        @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.23
+        node_modules/expo/node_modules/@expo/cli
+          @expo/cli@"54.0.23" from expo@54.0.33
+      peer expo@"*" from expo-asset@12.0.12
+      node_modules/expo-asset
+        expo-asset@"~12.0.12" from expo@54.0.33
+      peer expo@"*" from expo-constants@18.0.13
+      node_modules/expo-constants
+        expo-constants@"~18.0.13" from expo@54.0.33
+        expo-constants@"~18.0.12" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.33
+      peer expo@"*" from expo-file-system@19.0.21
+      node_modules/expo-file-system
+        expo-file-system@"~19.0.21" from expo@54.0.33
+      peer expo@"*" from expo-keep-awake@15.0.8
+      node_modules/expo-keep-awake
+        expo-keep-awake@"~15.0.8" from expo@54.0.33
+      peer expo@"*" from expo-sensors@15.0.8
+      node_modules/expo-sensors
+        expo-sensors@"~15.0.0" from the root project
+      peer expo@"*" from @expo/cli@54.0.23
+      node_modules/expo/node_modules/@expo/cli
+        @expo/cli@"54.0.23" from expo@54.0.33
+      peerOptional expo@"*" from babel-preset-expo@54.0.10
+      node_modules/expo/node_modules/babel-preset-expo
+        babel-preset-expo@"~54.0.10" from expo@54.0.33
+      peer expo@"*" from expo-av@16.0.8
+      node_modules/expo-av
+        expo-av@"~16.0.8" from the root project
+      peer expo@"*" from expo-font@14.0.11
+      node_modules/expo-font
+        expo-font@"~14.0.11" from the root project
+        expo-font@"~14.0.11" from expo@54.0.33
+        peer expo-font@">=14.0.4" from @expo/vector-icons@15.1.1
+        node_modules/expo/node_modules/@expo/vector-icons
+          @expo/vector-icons@"^15.0.3" from expo@54.0.33
+      peer expo@"*" from expo-haptics@15.0.8
+      node_modules/expo-haptics
+        expo-haptics@"~15.0.8" from the root project
+    peerOptional react-native@"*" from @expo/cli@54.0.23
+    node_modules/expo/node_modules/@expo/cli
+      @expo/cli@"54.0.23" from expo@54.0.33
+    peer react-native@"*" from @expo/vector-icons@15.1.1
+    node_modules/expo/node_modules/@expo/vector-icons
+      @expo/vector-icons@"^15.0.3" from expo@54.0.33
+    peer react-native@"*" from expo-asset@12.0.12
+    node_modules/expo-asset
+      expo-asset@"~12.0.12" from expo@54.0.33
+    peer react-native@"*" from expo-constants@18.0.13
+    node_modules/expo-constants
+      expo-constants@"~18.0.13" from expo@54.0.33
+      expo-constants@"~18.0.12" from expo-asset@12.0.12
+      node_modules/expo-asset
+        expo-asset@"~12.0.12" from expo@54.0.33
+    peer react-native@"*" from expo-file-system@19.0.21
+    node_modules/expo-file-system
+      expo-file-system@"~19.0.21" from expo@54.0.33
+    peer react-native@"*" from expo-modules-core@3.0.29
+    node_modules/expo-modules-core
+      expo-modules-core@"3.0.29" from expo@54.0.33
+      node_modules/expo
+        expo@"~54.0.0" from the root project
+        peerOptional expo@"*" from @expo/metro-config@54.0.14
+        node_modules/@expo/metro-config
+          @expo/metro-config@"54.0.14" from expo@54.0.33
+          @expo/metro-config@"~54.0.14" from @expo/cli@54.0.23
+          node_modules/expo/node_modules/@expo/cli
+            @expo/cli@"54.0.23" from expo@54.0.33
+        peer expo@"*" from @expo/prebuild-config@54.0.8
+        node_modules/@expo/prebuild-config
+          @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.23
+          node_modules/expo/node_modules/@expo/cli
+            @expo/cli@"54.0.23" from expo@54.0.33
+        peer expo@"*" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.33
+        peer expo@"*" from expo-constants@18.0.13
+        node_modules/expo-constants
+          expo-constants@"~18.0.13" from expo@54.0.33
+          expo-constants@"~18.0.12" from expo-asset@12.0.12
+          node_modules/expo-asset
+            expo-asset@"~12.0.12" from expo@54.0.33
+        peer expo@"*" from expo-file-system@19.0.21
+        node_modules/expo-file-system
+          expo-file-system@"~19.0.21" from expo@54.0.33
+        peer expo@"*" from expo-keep-awake@15.0.8
+        node_modules/expo-keep-awake
+          expo-keep-awake@"~15.0.8" from expo@54.0.33
+        peer expo@"*" from expo-sensors@15.0.8
+        node_modules/expo-sensors
+          expo-sensors@"~15.0.0" from the root project
+        peer expo@"*" from @expo/cli@54.0.23
+        node_modules/expo/node_modules/@expo/cli
+          @expo/cli@"54.0.23" from expo@54.0.33
+        peerOptional expo@"*" from babel-preset-expo@54.0.10
+        node_modules/expo/node_modules/babel-preset-expo
+          babel-preset-expo@"~54.0.10" from expo@54.0.33
+        peer expo@"*" from expo-av@16.0.8
+        node_modules/expo-av
+          expo-av@"~16.0.8" from the root project
+        peer expo@"*" from expo-font@14.0.11
+        node_modules/expo-font
+          expo-font@"~14.0.11" from the root project
+          expo-font@"~14.0.11" from expo@54.0.33
+          peer expo-font@">=14.0.4" from @expo/vector-icons@15.1.1
+          node_modules/expo/node_modules/@expo/vector-icons
+            @expo/vector-icons@"^15.0.3" from expo@54.0.33
+        peer expo@"*" from expo-haptics@15.0.8
+        node_modules/expo-haptics
+          expo-haptics@"~15.0.8" from the root project
+    peer react-native@"*" from expo-sensors@15.0.8
+    node_modules/expo-sensors
+      expo-sensors@"~15.0.0" from the root project
+    peer react-native@"*" from expo-av@16.0.8
+    node_modules/expo-av
+      expo-av@"~16.0.8" from the root project
+    peer react-native@"*" from expo-font@14.0.11
+    node_modules/expo-font
+      expo-font@"~14.0.11" from the root project
+      expo-font@"~14.0.11" from expo@54.0.33
+      peer expo-font@">=14.0.4" from @expo/vector-icons@15.1.1
+      node_modules/expo/node_modules/@expo/vector-icons
+        @expo/vector-icons@"^15.0.3" from expo@54.0.33
+    peer react-native@"*" from expo-status-bar@3.0.9
+    node_modules/expo-status-bar
+      expo-status-bar@"~3.0.9" from the root project
+    peer react-native@"*" from react-native-reanimated@4.1.6
+    node_modules/react-native-reanimated
+      react-native-reanimated@"~4.1.1" from the root project
+    peer react-native@"*" from react-native-worklets@0.7.4
+    node_modules/react-native-worklets
+      peer react-native-worklets@">=0.5.0" from react-native-reanimated@4.1.6
+      node_modules/react-native-reanimated
+        react-native-reanimated@"~4.1.1" from the root project
+    peer react-native@"*" from react-native-safe-area-context@5.6.2
+    node_modules/react-native-safe-area-context
+      react-native-safe-area-context@"~5.6.0" from the root project
+    peer react-native@"*" from react-native-svg@15.12.1
+    node_modules/react-native-svg
+      react-native-svg@"15.12.1" from the root project
+    peer react-native@"*" from react-native-is-edge-to-edge@1.3.1
+    node_modules/react-native-is-edge-to-edge
+      react-native-is-edge-to-edge@"^1.2.1" from expo-status-bar@3.0.9
+      node_modules/expo-status-bar
+        expo-status-bar@"~3.0.9" from the root project
+      react-native-is-edge-to-edge@"^1.2.1" from react-native-reanimated@4.1.6
+      node_modules/react-native-reanimated
+        react-native-reanimated@"~4.1.1" from the root project
+    peer react-native@"*" from @react-native/virtualized-lists@0.81.5
+
+Fix the upstream dependency conflict, or retry
+this command with --force or --legacy-peer-deps
+to accept an incorrect (and potentially broken) dependency resolution.
